@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Student Registration</title>
+</head>
+<body>
+  <h2>Student Registration Form</h2>
+  <form action="MyServlet" method="post">
+    Roll No: <input type="text" name="roll_no" required><br><br>
+    First Name: <input type="text" name="first_name" required><br><br>
+    Last Name: <input type="text" name="last_name" required><br><br>
+
+    Academic Year:
+    <select name="academic_year" required>
+      <option value="FY">FY</option>
+      <option value="SY">SY</option>
+      <option value="TY">TY</option>
+      <option value="BE">BE</option>
+    </select><br><br>
+
+    Gender:
+    <input type="radio" name="gender" value="Male" required>Male
+    <input type="radio" name="gender" value="Female">Female<br><br>
+
+    Qualification:
+    <input type="checkbox" name="qualification" value="SSC">SSC
+    <input type="checkbox" name="qualification" value="HSC">HSC
+    <input type="checkbox" name="qualification" value="Diploma">Diploma
+    <input type="checkbox" name="qualification" value="BE">BE<br><br>
+
+    <input type="submit" value="Register">
+  </form>
+</body>
+</html>
